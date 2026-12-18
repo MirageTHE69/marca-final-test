@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 import { getSettings } from '@/lib/cms';
+import { LEGAL_PAGES } from '@/lib/legal';
 
 /** Footer columns; contact details come from Site settings. */
 export default async function RiotFooter() {
@@ -86,10 +87,13 @@ export default async function RiotFooter() {
         }}
       >
         <span style={{ fontSize: 11, fontWeight: 600, color: 'rgba(18,18,18,.7)' }}>{site.copyright}</span>
-        <div style={{ display: 'flex', gap: 24 }}>
-          <Link href="/#contact" style={{ fontSize: 11, fontWeight: 600, color: 'rgba(18,18,18,.7)' }}>Privacy policy</Link>
-          <Link href="/#contact" style={{ fontSize: 11, fontWeight: 600, color: 'rgba(18,18,18,.7)' }}>Terms &amp; conditions</Link>
-        </div>
+        <nav aria-label="Legal" style={{ display: 'flex', flexWrap: 'wrap', gap: '10px 24px' }}>
+          {LEGAL_PAGES.map((p) => (
+            <Link key={p.slug} href={`/${p.slug}`} style={{ fontSize: 11, fontWeight: 600, color: 'rgba(18,18,18,.7)' }}>
+              {p.title}
+            </Link>
+          ))}
+        </nav>
       </div>
     </footer>
   );

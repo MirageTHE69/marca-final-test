@@ -25,13 +25,13 @@ export const Settings: GlobalConfig = {
             {
               type: 'row',
               fields: [
-                { name: 'phone', label: 'Phone (as shown)', type: 'text', required: true, admin: { width: '50%', placeholder: '092745 12086' } },
+                { name: 'phone', label: 'Phone (as shown)', type: 'text', required: true, admin: { width: '50%', placeholder: '+91 63531 42027' } },
                 {
                   name: 'phoneLink',
                   label: 'Phone (for calling)',
                   type: 'text',
                   required: true,
-                  admin: { width: '50%', placeholder: '+919274512086', description: 'Country code, no spaces.' },
+                  admin: { width: '50%', placeholder: '+916353142027', description: 'Country code, no spaces.' },
                 },
               ],
             },
