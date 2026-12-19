@@ -67,7 +67,7 @@ export default function RiotHero({ data }: { data: Home['hero'] }) {
           padding: 'clamp(20px,4vh,40px) 0',
         }}
       >
-        <h1 className="riot-display" style={{ fontSize: 'clamp(62px,15.5vw,248px)', letterSpacing: '-.055em', color: 'var(--r-cream)' }}>
+        <h1 className="riot-display" style={{ fontSize: 'clamp(min(62px,17vw),15.5vw,248px)', letterSpacing: '-.055em', color: 'var(--r-cream)' }}>
           {data.title}
         </h1>
         <span
